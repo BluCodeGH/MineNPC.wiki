@@ -16,4 +16,4 @@ Now it's time to make an NPC!
 
 You're finished! To start the NPC talking simply right-click it. Now you should open `basicExample.npc` in a text editor to get a sense of whats going on.
 
-Now head to [Creating your own NPC]() to make your own!
+Now head to [Creating your own NPC](https://github.com/BluCodeGH/MineNPC/wiki/Creating-your-own-NPC) to make your own!
