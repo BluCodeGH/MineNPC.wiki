@@ -11,13 +11,15 @@ Your may see a first line that looks like this:
 
 The `e` means that the NPC already exists in the world, so it knows to replace the old one, and to put its command blocks in the same place.
 
+**Note:** NPC names *cannot* have spaces in them, due to how selectors work (I think). Please correct me is there is a way to make them work with spaces.
+
 There are three different legal syntaxes for each line after the first:
 
 - `seconds text`
 - `/minecraft-command`
 - `/MineNPC-command`
 
-All of the syntaxes can be prefixed with a `.` to make them conditional, so they will only run if the previous line succeeded.
+All of the syntaxes can be prefixed with a `.` to make them conditional, so they will only run if the previous line succeeded. Also, all leading whitespace will be removed from every line.
 
 `seconds` is the number of seconds until the next line runs. It can be a decimal number.
 
