@@ -1,3 +1,5 @@
 Welcome to the MineNPC documentation!
 
-Please see the following sections to learn to use it.
+Start [here](https://github.com/BluCodeGH/MineNPC/wiki/Installing).
+
+Unfortunately the order in the sidebar is mixed up, but if you want to jump somewhere use that.
