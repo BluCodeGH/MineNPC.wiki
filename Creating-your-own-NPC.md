@@ -25,4 +25,4 @@ All of the syntaxes can be prefixed with a `.` to make them conditional, so they
 
 MineNPCs can run minecraft commands by simply writing the command, as can be seen in the `basicExample` NPC.
 
-Check out the [MineNPC Commands Reference]() for information about the MineNPC commands such as choices, movement and more.
+Check out the [MineNPC Commands Reference](https://github.com/BluCodeGH/MineNPC/wiki/MineNPC-Commands-Reference) for information about the MineNPC commands such as choices, movement and more.
