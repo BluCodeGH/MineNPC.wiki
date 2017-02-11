@@ -6,9 +6,9 @@ Now it's time to make an NPC!
 
 1. Download the `basicExample` npc file [here](https://github.com/BluCodeGH/MineNPC/tree/master/examples)
 
-2. Put it in the same folder as where you extracted MineNPC, or put it in a locatio you know the path to.
+2. Put it in the same folder as where you extracted MineNPC, or put it in a location you know the path to.
 
-3. Run `MineNPC.exe`. When it asks, input the name of the file if you put it in the same folder, in this case `basicExample.npc`, or the path to where you put it.
+3. If your on Windows, run `MineNPC.exe` by double clicking. If your on linux, open a terminal and `cd` to where you extracted MineNPC, and then run `./MineNPC`. When it asks, input the name of the file if you put it in the same folder, in this case `basicExample.npc`, or the path to where you put it.
 
 4. As with the setup install, it will automatically copy the command to your clipboard, and you need to paste in into a command block. If everything works, it will create your NPC.
 
