@@ -14,6 +14,8 @@ Now it's time to make an NPC!
 
 5. To move your NPC to where you want it, simply go to where it should be and type `/tp @e[name=INSERTNAME,tag=talks] @p`, replacing `INSETNAME` with the name of the NPC, in this case `basicExample`
 
+**Note:** There must be three blocks of empty space above where you place the installation command block the first time, and also above the first, purple command block for each NPC install.
+
 You're finished! To start the NPC talking simply right-click it. Now you should open `basicExample.npc` in a text editor to get a sense of whats going on.
 
 Now head to [Creating your own NPC](https://github.com/BluCodeGH/MineNPC/wiki/Creating-your-own-NPC) to make your own!
