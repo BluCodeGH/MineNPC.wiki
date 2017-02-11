@@ -13,6 +13,8 @@ Set everyone with a qs score of one less than num's qs score to num.
 This starts a choice. The options must be separated by ` | `. Make sure to include the spaces around it.
 Look at the `choicesExample` example for a good idea on how to use `/branch` and `/next`.
 
+**Note:** Every option of a branch must have at least one command that is not `/wait`. The NPC *will* break if there is an empty option.
+
 ####`/next`
 This separates outcomes for the options of a branch, and finishes a branch. Look at the `choicesExample` example for a good idea on how to use `/branch` and `/next`.
 
